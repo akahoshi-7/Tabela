@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="noo.css">
+    <title>Tabela</title>
+    <script>
+        function Mif() {
+            var aux = prompt("escolha um numero de 1 a 6")
+
+
+            switch (parseFloat(aux)) {
+
+                case 1:
+                    document.getElementById("um").innerHTML = "<img src='/img/chuchu.png' width='fit-content'>"
+                    break;
+                case 2:
+                    document.getElementById("dois").innerHTML = "<img src='/img/ba.png' width='fit-content'>"
+                    break;
+
+                case 3:
+                    document.getElementById("tres").innerHTML = "<img src='/img/atr2.png'>";
+                    break;
+
+                case 4:
+                    document.getElementById("quatro").innerHTML = "<img src='/img/atr8.png'>";
+                    break;
+
+                case 5:
+                    document.getElementById("cinco").innerHTML = "<img src='/img/fivebear.png'>";
+                    break;
+
+                case 6:
+                    document.getElementById("seis").innerHTML = "<img src='/img/cacas.png'>";
+                    break;
+
+                default:
+                    alert("invalido")
+                    break;
+            }
+        }
+
+    </script>
+</head>
+
+<body>
+    <table border="1">
+        <tr>
+            <td id="titu" colspan="3">Teste de Tabela</td>
+        </tr>
+        <tr colspan="3">
+            <td id="um">1</td>
+            <td id="dois">2</td>
+            <td id="tres">3</td>
+        </tr>
+        <tr>
+            <td id="quatro">4</td>
+            <td id="cinco">5</td>
+            <td id="seis">6</td>
+        <tr>
+            <td colspan="3"><button onclick="Mif()">Clique</button></td>
+        </tr>
+        <tr>
+            <td colspan="3"><button onclick="window.location.reload()">Limpar</button>
+        </tr>
+    </table>
+</body>
+
+</html>
